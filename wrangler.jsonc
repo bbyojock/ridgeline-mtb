@@ -1,8 +1,25 @@
 {
- "name":"ridgeline-mtb",
- "main":"worker.js",
- "compatibility_date":"2025-06-01",
- "assets":{"directory":"./public","binding":"ASSETS","run_worker_first":["/race"]},
- "durable_objects":{"bindings":[{"name":"LOBBY","class_name":"Lobby"}]},
- "migrations":[{"tag":"v1","new_sqlite_classes":["Lobby"]}]
+  "name": "ridgeline-mtb",
+  "workers_dev": true,
+  "main": "worker.js",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/race"]
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "LOBBY",
+        "class_name": "Lobby"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["Lobby"]
+    }
+  ]
 }
